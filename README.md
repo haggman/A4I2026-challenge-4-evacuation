@@ -638,11 +638,13 @@ own. Review before you accept.
    *another* **Enable APIs** button at the top. Click that too. Two prompts is expected—it isn't an
    error and you haven't done anything wrong. (If you ran the `gcloud` command in Step 3, both are
    already done.)
-3. **My Notebooks** → **Import** → source **URL**, and paste this:
+3. **My Notebooks** → **Import** → set the source to **Cloud Storage**, and paste this path:
 
    ```
-   https://raw.githubusercontent.com/haggman/A4I2026-challenge-4-evacuation/main/notebooks/c4_01_load_explore.ipynb
+   gs://class-demo/a4i-2026/notebooks/challenge-4-evacuation/c4_01_load_explore.ipynb
    ```
+
+   *(If the Cloud Storage option is missing or rejects the path, open https://storage.googleapis.com/class-demo/a4i-2026/notebooks/challenge-4-evacuation/c4_01_load_explore.ipynb in a browser tab to download the notebook, then use* ***Import → Upload****. The same file is in this repo at `notebooks/c4_01_load_explore.ipynb`.)*
 
 4. Click **Import**, open the notebook, set `STATE` at the top, and run the cells top to bottom. It
    takes a few minutes to run (the diagnostic cell at the bottom prints the exact figure) and rather
